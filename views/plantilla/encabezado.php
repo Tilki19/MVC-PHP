@@ -473,6 +473,13 @@
                   <p>Lista Marcas</p>
                 </a>
               </li>
+
+              <li class="nav-item">
+                <a href="?c=venta&a=mostrartodo" class="nav-link">
+                  <i class="nav-icon bi bi-file-earmark"></i>
+                  <p>Ventas</p>
+                </a>
+              </li>
           </nav>
         </div>
         <!--end::Sidebar Wrapper-->
